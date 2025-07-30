@@ -1,0 +1,132 @@
+/* All common css start */
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Open Sans", sans-serif;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+/* all common css end */
+/* header part start */
+#headerpart{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    padding: 20px 0;
+    /* background: floralwhite; */
+}
+.logumenu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+}
+.menu ul li a{
+    padding: 0 30px;
+    font-size: 20px;
+    font-weight: 400;
+    color: #474747;
+     transition: .4s; 
+} 
+ .menu ul li a:hover{
+ color: tomato;
+} 
+.menu ul li .button{
+    padding: 15px 20px;
+    background: #FD6E0A;
+    border-radius: 5px;
+    color: white;
+}
+  .menu ul li .button:hover{
+    color: black;
+    background: transparent;
+}  
+/* header part end */
+/* banner part start */
+#bannerpart{
+    padding-top: 315px;
+    padding-bottom: 185px;
+    background: url(../images/Screenshot\ 2025-07-29\ 205034.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bannertext h1{
+      font-size:80px ;
+      font-weight: 700;|
+      color: #181818;
+      padding-top: 30px;
+      padding-bottom:35px ;
+}
+.bannertext h4{
+    font-size:40px ;
+      font-weight:600 ;|
+      color: #474747; ;
+}
+.bannertext p{
+    font-size: 15px;
+      font-weight: 400;|
+      color: #757575; 
+      line-height: 30px;
+      width: 585px;
+}
+.bannertext a{
+    padding: 15px 20px;
+    background: #FD6E0A;
+    color: white;
+    border-radius: 5px;
+    margin-right: 15px;
+    margin-top: 55px;
+    transition: .5s;
+    border: 1px solid #FD6E0A;
+}
+.bannertext a:hover{
+    color: tomato;
+    background: transparent;
+}
+/* banner part end */
+/* about part start */
+#aboutpart{
+    padding: 130px;
+    background:white;
+}
+.abouttexts{
+    text-align: center;
+    padding: 130px 155px;
+    background: #fff8f3;
+}
+.abouttexts h3{
+    font-size: 40px;
+    font-weight: 700;
+    color: #181818;
+    padding-bottom: 30px;
+}
+.abouttexts p{
+    font-size: 19px;
+    font-weight: 400;
+    color: #757575;
+    line-height: 30px;
+    /* width: 670px; */
+    /* margin:  0 auto; */
+}
+.mydetails{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    font-size: 18px;
+}
+>
+ /* about part end */
+
